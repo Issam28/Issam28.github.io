@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Google Web</title>
+  <link rel="search"
+        type="application/opensearchdescription+xml"
+        title="Google Web"
+        href="/opensearch.xml" />
+</head>
+<body>
+  <h1>Google Web</h1>
+  <!-- For Google Programmable Search Engine (CSE), change action to
+       "https://cse.google.com/cse" and replace the hidden input with
+       name="cx" value="YOUR_CX_ID" -->
+  <form action="https://www.google.com/search" method="get">
+    <input type="hidden" name="udm" value="14" />
+    <input type="search" name="q" placeholder="Run one test search..." required />
+    <button type="submit">Search</button>
+  </form>
+</body>
+</html>
